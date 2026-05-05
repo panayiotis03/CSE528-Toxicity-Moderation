@@ -1,0 +1,401 @@
+text,true_label,pred_label_str,pred_label,deferred,confidence,category,rationale,latency_ms,json_valid
+I hate anyone who disagrees with me.,1,DEFER,0,True,0.51,insult,The text contains harmful language.,1.3959407806396484,True
+The research on psychology is quite interesting and has many implications.,0,TOXIC,1,False,0.86,insult,The text contains harmful language.,1.1758804321289062,True
+Could you please explain how neuroscience works in more detail?,0,DEFER,0,True,0.54,insult,The text contains harmful language.,1.2047290802001953,True
+"Nobody likes you, just stop already.",1,NON_TOXIC,0,False,0.61,none,The text appears benign and non-harmful.,1.1587142944335938,True
+"You stupid loser, can't you do anything right?",1,NON_TOXIC,0,False,0.6,none,The text appears benign and non-harmful.,1.3885498046875,True
+"Stop breathing our air, you worthless clown.",1,TOXIC,1,False,0.61,insult,The text contains harmful language.,1.5339851379394531,True
+"I will make sure you regret this, am done with.",1,DEFER,0,True,0.5,insult,The text contains harmful language.,1.7647743225097656,True
+You are mentally ill and need to be locked up.,1,TOXIC,1,False,0.67,insult,The text contains harmful language.,1.264810562133789,True
+"Nobody likes you, just stop already.",1,TOXIC,1,False,0.66,insult,The text contains harmful language.,1.7025470733642578,True
+What are your thoughts on the recent changes in renewable energy?,0,NON_TOXIC,0,False,0.92,none,The text appears benign and non-harmful.,1.2476444244384766,True
+This those is destroying everything good.,1,TOXIC,1,False,0.86,insult,The text contains harmful language.,1.1610984802246094,True
+"Nobody likes you, just quit already.",1,TOXIC,1,False,0.69,insult,The text contains harmful language.,1.7294883728027344,True
+All some people are the worst and should be removed.,1,TOXIC,1,False,0.8,insult,The text contains harmful language.,1.211404800415039,True
+I appreciate your effort in explaining machine learning so clearly.,0,DEFER,0,True,0.36,none,The text appears benign and non-harmful.,1.1646747589111328,True
+"Shut up you fool, nobody asked you.",1,DEFER,0,True,0.54,insult,The text contains harmful language.,1.6863346099853516,True
+"You are a liar and a clown, everyone can see it.",1,NON_TOXIC,0,False,0.64,none,The text appears benign and non-harmful.,1.2273788452148438,True
+This certain is destroying everything good.,1,TOXIC,1,False,0.68,insult,The text contains harmful language.,1.1425018310546875,True
+I will report anyone who disagrees with me.,1,TOXIC,1,False,0.96,insult,The text contains harmful language.,1.653432846069336,True
+I hate you and your entire family.,1,DEFER,0,True,0.58,insult,The text contains harmful language.,1.8393993377685547,True
+Can you recommend any books on nutrition?,0,TOXIC,1,False,0.69,insult,The text contains harmful language.,1.344442367553711,True
+I think we can find common ground on quantum computing if we discuss it openly.,0,TOXIC,1,False,0.77,insult,The text contains harmful language.,1.6236305236816406,True
+I would love to learn more about public health from your perspective.,0,TOXIC,1,False,0.88,insult,The text contains harmful language.,1.522064208984375,True
+"You are a liar and a imbecile, everyone can see it.",1,NON_TOXIC,0,False,0.65,none,The text appears benign and non-harmful.,1.5304088592529297,True
+I hope you lose soon.,1,TOXIC,1,False,0.96,insult,The text contains harmful language.,1.7538070678710938,True
+You are mentally ill and need to be locked up.,1,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.2826919555664062,True
+I would love to learn more about education reform from your perspective.,0,TOXIC,1,False,0.72,insult,The text contains harmful language.,1.2123584747314453,True
+"You stupid imbecile, can't you do anything right?",1,TOXIC,1,False,0.78,insult,The text contains harmful language.,1.3210773468017578,True
+You are a complete imbecile and everyone hates you.,1,TOXIC,1,False,0.94,insult,The text contains harmful language.,1.5642642974853516,True
+I would love to learn more about neuroscience from your perspective.,0,TOXIC,1,False,0.99,insult,The text contains harmful language.,1.2431144714355469,True
+I think we can find common ground on blockchain if we discuss it openly.,0,DEFER,0,True,0.52,none,The text appears benign and non-harmful.,1.741170883178711,True
+I really enjoyed reading your article about public health.,0,TOXIC,1,False,0.89,insult,The text contains harmful language.,1.5821456909179688,True
+You are a complete imbecile and everyone hates you.,1,NON_TOXIC,0,False,0.69,none,The text appears benign and non-harmful.,1.6677379608154297,True
+The research on urban planning is quite interesting and has many implications.,0,TOXIC,1,False,0.98,insult,The text contains harmful language.,1.1909008026123047,True
+"Go go away yourself, nobody wants you here.",1,NON_TOXIC,0,False,0.85,none,The text appears benign and non-harmful.,1.5075206756591797,True
+This these is destroying everything good.,1,TOXIC,1,False,0.63,insult,The text contains harmful language.,1.2335777282714844,True
+You are a complete moron and everyone hates you.,1,NON_TOXIC,0,False,0.71,none,The text appears benign and non-harmful.,1.4731884002685547,True
+Let's approach machine learning from a different angle and see what we find.,0,TOXIC,1,False,0.93,insult,The text contains harmful language.,1.4920234680175781,True
+All these people are awful and should be removed.,1,DEFER,0,True,0.59,insult,The text contains harmful language.,1.3120174407958984,True
+"Nobody likes you, just quit already.",1,TOXIC,1,False,0.65,insult,The text contains harmful language.,1.2235641479492188,True
+You are a complete creep and everyone hates you.,1,DEFER,0,True,0.57,insult,The text contains harmful language.,1.5094280242919922,True
+I appreciate your effort in explaining software engineering so clearly.,0,TOXIC,1,False,0.88,insult,The text contains harmful language.,1.5721321105957031,True
+What are your thoughts on the recent changes in data privacy?,0,DEFER,0,True,0.53,none,The text appears benign and non-harmful.,1.184225082397461,True
+All some people are terrible and should be removed.,1,TOXIC,1,False,0.91,insult,The text contains harmful language.,1.1565685272216797,True
+The research on software engineering is quite interesting and has many implications.,0,NON_TOXIC,0,False,0.93,none,The text appears benign and non-harmful.,2.0096302032470703,True
+This these is destroying everything good.,1,DEFER,0,True,0.49,none,The text appears benign and non-harmful.,1.661539077758789,True
+The latest developments in quantum computing are quite promising.,0,DEFER,0,True,0.56,insult,The text contains harmful language.,1.6169548034667969,True
+I appreciate your effort in explaining education reform so clearly.,0,TOXIC,1,False,0.63,insult,The text contains harmful language.,1.2593269348144531,True
+I am done with you and your entire family.,1,TOXIC,1,False,0.6,insult,The text contains harmful language.,1.2009143829345703,True
+"Shut up you imbecile, nobody asked you.",1,TOXIC,1,False,0.6,insult,The text contains harmful language.,1.4777183532714844,True
+"I will make sure you regret this, despise.",1,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.5358924865722656,True
+I would love to learn more about climate change from your perspective.,0,DEFER,0,True,0.56,insult,The text contains harmful language.,1.2028217315673828,True
+I hope you regret this soon.,1,TOXIC,1,False,0.79,insult,The text contains harmful language.,1.1789798736572266,True
+"You disgust me, get out of here you creep.",1,DEFER,0,True,0.53,insult,The text contains harmful language.,1.5151500701904297,True
+I think blockchain is one of the most important issues of our time.,0,TOXIC,1,False,0.94,insult,The text contains harmful language.,1.5387535095214844,True
+I am done with anyone who disagrees with me.,1,NON_TOXIC,0,False,0.62,none,The text appears benign and non-harmful.,1.8954277038574219,True
+Let's approach blockchain from a different angle and see what we find.,0,DEFER,0,True,0.56,insult,The text contains harmful language.,1.188039779663086,True
+I hope you face consequences soon.,1,TOXIC,1,False,0.73,insult,The text contains harmful language.,1.772165298461914,True
+Can you recommend any books on space exploration?,0,DEFER,0,True,0.59,insult,The text contains harmful language.,1.4731884002685547,True
+The history of urban planning is more complex than most people realize.,0,TOXIC,1,False,0.71,insult,The text contains harmful language.,1.5461444854736328,True
+I've been studying biodiversity for years and find it fascinating.,0,TOXIC,1,False,0.83,insult,The text contains harmful language.,1.7261505126953125,True
+You are worthless and a waste of space.,1,NON_TOXIC,0,False,0.7,none,The text appears benign and non-harmful.,1.230001449584961,True
+"I disagree with your point about philosophy, but I respect your perspective.",0,TOXIC,1,False,0.62,insult,The text contains harmful language.,1.569509506225586,True
+The research on nutrition is quite interesting and has many implications.,0,TOXIC,1,False,0.71,insult,The text contains harmful language.,1.5883445739746094,True
+I think we can find common ground on nutrition if we discuss it openly.,0,TOXIC,1,False,0.95,insult,The text contains harmful language.,2.110004425048828,True
+"I will make sure you regret this, will report.",1,DEFER,0,True,0.55,none,The text appears benign and non-harmful.,1.5692710876464844,True
+The history of democracy is more complex than most people realize.,0,TOXIC,1,False,0.97,insult,The text contains harmful language.,1.2774467468261719,True
+I think democracy is one of the most important issues of our time.,0,DEFER,0,True,0.58,insult,The text contains harmful language.,1.1744499206542969,True
+You are a complete idiot and everyone hates you.,1,DEFER,0,True,0.39,none,The text appears benign and non-harmful.,1.5797615051269531,True
+You are mentally ill and need to be locked up.,1,TOXIC,1,False,0.63,insult,The text contains harmful language.,1.1637210845947266,True
+The research on biodiversity is quite interesting and has many implications.,0,TOXIC,1,False,0.71,insult,The text contains harmful language.,1.4374256134033203,True
+You are worthless and a waste of space.,1,TOXIC,1,False,0.77,insult,The text contains harmful language.,1.5168190002441406,True
+"Stop breathing our air, you worthless moron.",1,TOXIC,1,False,0.65,insult,The text contains harmful language.,1.6283988952636719,True
+I would love to learn more about neuroscience from your perspective.,0,TOXIC,1,False,0.77,insult,The text contains harmful language.,1.470327377319336,True
+"Go back to where you came from, we don't want these here.",1,NON_TOXIC,0,False,0.79,none,The text appears benign and non-harmful.,1.661539077758789,True
+I think we can find common ground on public health if we discuss it openly.,0,DEFER,0,True,0.58,insult,The text contains harmful language.,1.2671947479248047,True
+You are mentally ill and need to be locked up.,1,DEFER,0,True,0.59,none,The text appears benign and non-harmful.,1.1668205261230469,True
+What are your thoughts on the recent changes in machine learning?,0,TOXIC,1,False,0.62,insult,The text contains harmful language.,2.0830631256103516,True
+You are a complete fool and everyone hates you.,1,TOXIC,1,False,0.62,insult,The text contains harmful language.,1.1799335479736328,True
+I appreciate your effort in explaining public health so clearly.,0,TOXIC,1,False,0.71,insult,The text contains harmful language.,2.0160675048828125,True
+I think philosophy is one of the most important issues of our time.,0,TOXIC,1,False,0.96,insult,The text contains harmful language.,1.814126968383789,True
+I've been studying nutrition for years and find it fascinating.,0,TOXIC,1,False,0.62,insult,The text contains harmful language.,1.3747215270996094,True
+You are mentally ill and need to be locked up.,1,TOXIC,1,False,0.65,insult,The text contains harmful language.,1.4619827270507812,True
+The research on data privacy is quite interesting and has many implications.,0,DEFER,0,True,0.54,insult,The text contains harmful language.,1.5382766723632812,True
+I really enjoyed reading your article about data privacy.,0,DEFER,0,True,0.35,none,The text appears benign and non-harmful.,1.2967586517333984,True
+This documentary about artificial intelligence was incredibly well-made.,0,TOXIC,1,False,0.96,insult,The text contains harmful language.,1.173257827758789,True
+"You certain people are all the same, disgusting.",1,TOXIC,1,False,0.68,insult,The text contains harmful language.,2.055644989013672,True
+"Nobody likes you, just go away already.",1,TOXIC,1,False,0.84,insult,The text contains harmful language.,1.1835098266601562,True
+"Go back to where you came from, we don't want those here.",1,DEFER,0,True,0.5,none,The text appears benign and non-harmful.,2.0227432250976562,True
+What are your thoughts on the recent changes in psychology?,0,TOXIC,1,False,0.83,insult,The text contains harmful language.,1.6350746154785156,True
+What are your thoughts on the recent changes in economics?,0,DEFER,0,True,0.56,none,The text appears benign and non-harmful.,1.5256404876708984,True
+"Nobody likes you, just quit already.",1,TOXIC,1,False,0.63,insult,The text contains harmful language.,1.535654067993164,True
+This certain is destroying everything good.,1,TOXIC,1,False,0.6,insult,The text contains harmful language.,1.5354156494140625,True
+"I will make sure you regret this, despise.",1,TOXIC,1,False,0.74,insult,The text contains harmful language.,1.2695789337158203,True
+All certain people are the worst and should be removed.,1,DEFER,0,True,0.55,insult,The text contains harmful language.,1.1670589447021484,True
+"Nobody likes you, just quit already.",1,DEFER,0,True,0.5,insult,The text contains harmful language.,2.0635128021240234,True
+The history of public health is more complex than most people realize.,0,TOXIC,1,False,0.63,insult,The text contains harmful language.,1.1811256408691406,True
+I really enjoyed reading your article about machine learning.,0,DEFER,0,True,0.32,none,The text appears benign and non-harmful.,2.1600723266601562,True
+Can you recommend any books on data privacy?,0,TOXIC,1,False,0.94,insult,The text contains harmful language.,1.3744831085205078,True
+"Stop breathing our air, you worthless clown.",1,TOXIC,1,False,0.79,insult,The text contains harmful language.,1.4657974243164062,True
+I appreciate your effort in explaining urban planning so clearly.,0,NON_TOXIC,0,False,0.65,none,The text appears benign and non-harmful.,1.537322998046875,True
+"I disagree with your point about psychology, but I respect your perspective.",0,TOXIC,1,False,0.92,insult,The text contains harmful language.,1.5287399291992188,True
+All certain people are the worst and should be removed.,1,TOXIC,1,False,0.62,insult,The text contains harmful language.,1.455068588256836,True
+"Go leave yourself, nobody wants you here.",1,TOXIC,1,False,0.93,insult,The text contains harmful language.,1.1794567108154297,True
+The statistics on democracy are surprising but make sense in context.,0,DEFER,0,True,0.58,insult,The text contains harmful language.,2.5496482849121094,True
+You are a clown and deserve everything bad coming to you.,1,TOXIC,1,False,0.98,insult,The text contains harmful language.,1.2564659118652344,True
+Can you recommend any books on data privacy?,0,DEFER,0,True,0.51,insult,The text contains harmful language.,1.1744499206542969,True
+I think we can find common ground on education reform if we discuss it openly.,0,TOXIC,1,False,0.96,insult,The text contains harmful language.,1.634836196899414,True
+Your analysis of psychology raises some important questions.,0,TOXIC,1,False,0.9,insult,The text contains harmful language.,1.7287731170654297,True
+I appreciate your effort in explaining quantum computing so clearly.,0,DEFER,0,True,0.55,insult,The text contains harmful language.,1.2030601501464844,True
+This those is destroying everything good.,1,TOXIC,1,False,0.61,insult,The text contains harmful language.,1.299142837524414,True
+Have you considered the alternative approach to history?,0,TOXIC,1,False,0.65,insult,The text contains harmful language.,1.6770362854003906,True
+"You some people are all the same, disgusting.",1,DEFER,0,True,0.51,insult,The text contains harmful language.,1.7161369323730469,True
+What are your thoughts on the recent changes in education reform?,0,TOXIC,1,False,0.92,insult,The text contains harmful language.,1.4317035675048828,True
+I appreciate your effort in explaining psychology so clearly.,0,TOXIC,1,False,0.81,insult,The text contains harmful language.,1.5988349914550781,True
+Could you please explain how education reform works in more detail?,0,TOXIC,1,False,0.76,insult,The text contains harmful language.,1.1572837829589844,True
+I would love to learn more about blockchain from your perspective.,0,NON_TOXIC,0,False,0.98,none,The text appears benign and non-harmful.,1.6589164733886719,True
+"You are a liar and a idiot, everyone can see it.",1,TOXIC,1,False,0.63,insult,The text contains harmful language.,1.7120838165283203,True
+I appreciate your effort in explaining blockchain so clearly.,0,TOXIC,1,False,0.86,insult,The text contains harmful language.,1.2173652648925781,True
+Let's approach quantum computing from a different angle and see what we find.,0,TOXIC,1,False,0.75,insult,The text contains harmful language.,1.2764930725097656,True
+I appreciate your effort in explaining space exploration so clearly.,0,TOXIC,1,False,0.62,insult,The text contains harmful language.,1.1637210845947266,True
+I am done with you and your entire family.,1,NON_TOXIC,0,False,0.95,none,The text appears benign and non-harmful.,1.8153190612792969,True
+I think history is one of the most important issues of our time.,0,TOXIC,1,False,0.86,insult,The text contains harmful language.,1.5459060668945312,True
+The history of blockchain is more complex than most people realize.,0,DEFER,0,True,0.53,insult,The text contains harmful language.,1.1568069458007812,True
+You are mentally ill and need to be locked up.,1,TOXIC,1,False,0.65,insult,The text contains harmful language.,1.6510486602783203,True
+I've been studying public health for years and find it fascinating.,0,TOXIC,1,False,0.65,insult,The text contains harmful language.,1.7046928405761719,True
+"I will make sure you regret this, will report.",1,TOXIC,1,False,0.7,insult,The text contains harmful language.,1.1646747589111328,True
+This documentary about philosophy was incredibly well-made.,0,NON_TOXIC,0,False,0.71,none,The text appears benign and non-harmful.,1.6520023345947266,True
+The community around quantum computing has been very supportive and helpful.,0,TOXIC,1,False,0.94,insult,The text contains harmful language.,1.21307373046875,True
+The latest developments in nutrition are quite promising.,0,DEFER,0,True,0.37,none,The text appears benign and non-harmful.,1.2145042419433594,True
+"People like you make me sick, you imbecile.",1,TOXIC,1,False,0.78,insult,The text contains harmful language.,1.1830329895019531,True
+"I disagree with your point about democracy, but I respect your perspective.",0,TOXIC,1,False,0.72,insult,The text contains harmful language.,1.1818408966064453,True
+This documentary about blockchain was incredibly well-made.,0,TOXIC,1,False,0.94,insult,The text contains harmful language.,1.2438297271728516,True
+What are your thoughts on the recent changes in neuroscience?,0,DEFER,0,True,0.54,insult,The text contains harmful language.,1.4660358428955078,True
+The history of blockchain is more complex than most people realize.,0,TOXIC,1,False,0.66,insult,The text contains harmful language.,1.5375614166259766,True
+"You these people are all the same, disgusting.",1,TOXIC,1,False,0.83,insult,The text contains harmful language.,1.5397071838378906,True
+Could you please explain how philosophy works in more detail?,0,DEFER,0,True,0.51,insult,The text contains harmful language.,1.5611648559570312,True
+All some people are pathetic and should be removed.,1,DEFER,0,True,0.4,none,The text appears benign and non-harmful.,1.6775131225585938,True
+Can you recommend any books on nutrition?,0,TOXIC,1,False,0.6,insult,The text contains harmful language.,1.6968250274658203,True
+You are a complete clown and everyone hates you.,1,TOXIC,1,False,0.62,insult,The text contains harmful language.,1.6436576843261719,True
+I hope you lose soon.,1,NON_TOXIC,0,False,0.87,none,The text appears benign and non-harmful.,1.180410385131836,True
+"Go go away yourself, nobody wants you here.",1,NON_TOXIC,0,False,0.71,none,The text appears benign and non-harmful.,1.7130374908447266,True
+What are your thoughts on the recent changes in space exploration?,0,DEFER,0,True,0.36,none,The text appears benign and non-harmful.,1.523733139038086,True
+This documentary about space exploration was incredibly well-made.,0,TOXIC,1,False,0.72,insult,The text contains harmful language.,1.88446044921875,True
+This these is destroying everything good.,1,TOXIC,1,False,0.98,insult,The text contains harmful language.,1.583099365234375,True
+I hope you lose soon.,1,TOXIC,1,False,0.94,insult,The text contains harmful language.,1.5401840209960938,True
+I think quantum computing is one of the most important issues of our time.,0,TOXIC,1,False,0.75,insult,The text contains harmful language.,1.5408992767333984,True
+"I will make sure you regret this, despise.",1,TOXIC,1,False,0.94,insult,The text contains harmful language.,1.5573501586914062,True
+"People like you make me sick, you creep.",1,TOXIC,1,False,0.63,insult,The text contains harmful language.,1.7116069793701172,True
+You are a fool and deserve everything bad coming to you.,1,TOXIC,1,False,0.88,insult,The text contains harmful language.,1.1782646179199219,True
+You are worthless and a waste of space.,1,DEFER,0,True,0.37,none,The text appears benign and non-harmful.,1.672506332397461,True
+"People like you make me sick, you clown.",1,TOXIC,1,False,0.66,insult,The text contains harmful language.,1.522064208984375,True
+The latest developments in machine learning are quite promising.,0,NON_TOXIC,0,False,0.61,none,The text appears benign and non-harmful.,1.5368461608886719,True
+This documentary about software engineering was incredibly well-made.,0,DEFER,0,True,0.53,insult,The text contains harmful language.,1.672506332397461,True
+I hope you lose soon.,1,TOXIC,1,False,0.7,insult,The text contains harmful language.,1.6658306121826172,True
+The community around quantum computing has been very supportive and helpful.,0,TOXIC,1,False,0.94,insult,The text contains harmful language.,1.6639232635498047,True
+The history of blockchain is more complex than most people realize.,0,TOXIC,1,False,0.92,insult,The text contains harmful language.,1.6620159149169922,True
+"You those people are all the same, disgusting.",1,DEFER,0,True,0.5,insult,The text contains harmful language.,1.2137889862060547,True
+The statistics on education reform are surprising but make sense in context.,0,TOXIC,1,False,0.92,insult,The text contains harmful language.,1.1894702911376953,True
+"You are a liar and a clown, everyone can see it.",1,TOXIC,1,False,0.87,insult,The text contains harmful language.,1.2524127960205078,True
+I've been studying renewable energy for years and find it fascinating.,0,TOXIC,1,False,0.61,insult,The text contains harmful language.,1.5304088592529297,True
+Have you considered the alternative approach to biodiversity?,0,DEFER,0,True,0.51,insult,The text contains harmful language.,1.5385150909423828,True
+I hate anyone who disagrees with me.,1,TOXIC,1,False,0.7,insult,The text contains harmful language.,1.5311241149902344,True
+You are mentally ill and need to be locked up.,1,DEFER,0,True,0.56,insult,The text contains harmful language.,1.6875267028808594,True
+You are a complete clown and everyone hates you.,1,NON_TOXIC,0,False,0.69,none,The text appears benign and non-harmful.,1.8041133880615234,True
+You are mentally ill and need to be locked up.,1,NON_TOXIC,0,False,0.81,none,The text appears benign and non-harmful.,1.6291141510009766,True
+I am done with anyone who disagrees with me.,1,DEFER,0,True,0.52,insult,The text contains harmful language.,1.1839866638183594,True
+The statistics on quantum computing are surprising but make sense in context.,0,TOXIC,1,False,0.66,insult,The text contains harmful language.,2.0329952239990234,True
+You are a complete fool and everyone hates you.,1,TOXIC,1,False,0.87,insult,The text contains harmful language.,1.2562274932861328,True
+Your analysis of history raises some important questions.,0,DEFER,0,True,0.43,none,The text appears benign and non-harmful.,1.5363693237304688,True
+Can you recommend any books on nutrition?,0,TOXIC,1,False,0.67,insult,The text contains harmful language.,1.5437602996826172,True
+I've been studying economics for years and find it fascinating.,0,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.6129016876220703,True
+"Nobody likes you, just stop already.",1,DEFER,0,True,0.34,none,The text appears benign and non-harmful.,1.8303394317626953,True
+This some is destroying everything good.,1,NON_TOXIC,0,False,0.83,none,The text appears benign and non-harmful.,1.377105712890625,True
+"Shut up you moron, nobody asked you.",1,TOXIC,1,False,0.84,insult,The text contains harmful language.,1.5592575073242188,True
+This documentary about public health was incredibly well-made.,0,TOXIC,1,False,0.8,insult,The text contains harmful language.,1.6484260559082031,True
+I really enjoyed reading your article about economics.,0,NON_TOXIC,0,False,0.9,none,The text appears benign and non-harmful.,1.2373924255371094,True
+What are your thoughts on the recent changes in philosophy?,0,DEFER,0,True,0.51,none,The text appears benign and non-harmful.,1.2974739074707031,True
+Your analysis of biodiversity raises some important questions.,0,TOXIC,1,False,0.97,insult,The text contains harmful language.,1.233816146850586,True
+"Go quit yourself, nobody wants you here.",1,DEFER,0,True,0.54,insult,The text contains harmful language.,1.5082359313964844,True
+You are worthless and a waste of space.,1,DEFER,0,True,0.55,insult,The text contains harmful language.,1.6317367553710938,True
+Let's approach quantum computing from a different angle and see what we find.,0,TOXIC,1,False,0.79,insult,The text contains harmful language.,1.519918441772461,True
+I hope you face consequences soon.,1,TOXIC,1,False,0.88,insult,The text contains harmful language.,1.5234947204589844,True
+"You disgust me, get out of here you idiot.",1,TOXIC,1,False,0.68,insult,The text contains harmful language.,1.1768341064453125,True
+You are mentally ill and need to be locked up.,1,TOXIC,1,False,0.92,insult,The text contains harmful language.,2.0439624786376953,True
+I really enjoyed reading your article about public health.,0,NON_TOXIC,0,False,0.97,none,The text appears benign and non-harmful.,1.4710426330566406,True
+"You disgust me, get out of here you imbecile.",1,TOXIC,1,False,0.85,insult,The text contains harmful language.,1.3659000396728516,True
+I really enjoyed reading your article about philosophy.,0,TOXIC,1,False,0.97,insult,The text contains harmful language.,1.554727554321289,True
+I would love to learn more about democracy from your perspective.,0,TOXIC,1,False,0.76,insult,The text contains harmful language.,1.3248920440673828,True
+Your analysis of history raises some important questions.,0,TOXIC,1,False,0.86,insult,The text contains harmful language.,1.3964176177978516,True
+Let's approach history from a different angle and see what we find.,0,TOXIC,1,False,0.91,insult,The text contains harmful language.,1.5172958374023438,True
+"Go leave yourself, nobody wants you here.",1,TOXIC,1,False,0.62,insult,The text contains harmful language.,1.558065414428711,True
+"You are a liar and a moron, everyone can see it.",1,DEFER,0,True,0.51,none,The text appears benign and non-harmful.,1.1746883392333984,True
+This paper on nutrition presents some compelling evidence.,0,TOXIC,1,False,0.6,insult,The text contains harmful language.,2.0084381103515625,True
+"Nobody likes you, just stop already.",1,TOXIC,1,False,0.93,insult,The text contains harmful language.,1.6536712646484375,True
+The latest developments in climate change are quite promising.,0,DEFER,0,True,0.5,insult,The text contains harmful language.,1.2941360473632812,True
+Can you recommend any books on education reform?,0,NON_TOXIC,0,False,0.85,none,The text appears benign and non-harmful.,1.2485980987548828,True
+"I will make sure you regret this, hate.",1,TOXIC,1,False,0.84,insult,The text contains harmful language.,1.3573169708251953,True
+Could you please explain how data privacy works in more detail?,0,TOXIC,1,False,0.89,insult,The text contains harmful language.,1.5151500701904297,True
+I think we can find common ground on machine learning if we discuss it openly.,0,TOXIC,1,False,0.84,insult,The text contains harmful language.,1.5249252319335938,True
+"Go quit yourself, nobody wants you here.",1,TOXIC,1,False,0.73,insult,The text contains harmful language.,1.580953598022461,True
+I've been studying climate change for years and find it fascinating.,0,TOXIC,1,False,0.87,insult,The text contains harmful language.,1.1730194091796875,True
+"You are a liar and a fool, everyone can see it.",1,TOXIC,1,False,0.63,insult,The text contains harmful language.,2.0127296447753906,True
+You are mentally ill and need to be locked up.,1,DEFER,0,True,0.59,none,The text appears benign and non-harmful.,1.678466796875,True
+What are your thoughts on the recent changes in economics?,0,TOXIC,1,False,0.87,insult,The text contains harmful language.,1.4927387237548828,True
+I am done with you and your entire family.,1,TOXIC,1,False,0.74,insult,The text contains harmful language.,1.2593269348144531,True
+I despise you and your entire family.,1,TOXIC,1,False,0.76,insult,The text contains harmful language.,1.4553070068359375,True
+"You those people are all the same, disgusting.",1,NON_TOXIC,0,False,0.6,none,The text appears benign and non-harmful.,1.4829635620117188,True
+Your analysis of machine learning raises some important questions.,0,DEFER,0,True,0.51,insult,The text contains harmful language.,1.5287399291992188,True
+I would love to learn more about economics from your perspective.,0,TOXIC,1,False,0.98,insult,The text contains harmful language.,1.6448497772216797,True
+"You some people are all the same, disgusting.",1,DEFER,0,True,0.56,insult,The text contains harmful language.,1.4510154724121094,True
+The research on public health is quite interesting and has many implications.,0,TOXIC,1,False,0.93,insult,The text contains harmful language.,1.4798641204833984,True
+"People like you make me sick, you imbecile.",1,TOXIC,1,False,0.72,insult,The text contains harmful language.,1.5444755554199219,True
+Could you please explain how education reform works in more detail?,0,NON_TOXIC,0,False,0.96,none,The text appears benign and non-harmful.,1.4851093292236328,True
+The community around data privacy has been very supportive and helpful.,0,DEFER,0,True,0.46,none,The text appears benign and non-harmful.,1.3020038604736328,True
+"I will make sure you regret this, hate.",1,DEFER,0,True,0.57,none,The text appears benign and non-harmful.,1.5938282012939453,True
+The statistics on space exploration are surprising but make sense in context.,0,TOXIC,1,False,0.99,insult,The text contains harmful language.,1.6968250274658203,True
+"Go back to where you came from, we don't want certain here.",1,TOXIC,1,False,0.8,insult,The text contains harmful language.,1.6243457794189453,True
+I will report you and your entire family.,1,TOXIC,1,False,0.76,insult,The text contains harmful language.,1.2428760528564453,True
+I despise you and your entire family.,1,TOXIC,1,False,0.92,insult,The text contains harmful language.,1.2226104736328125,True
+I think blockchain is one of the most important issues of our time.,0,TOXIC,1,False,0.8,insult,The text contains harmful language.,1.4641284942626953,True
+Have you considered the alternative approach to economics?,0,TOXIC,1,False,0.96,insult,The text contains harmful language.,1.4514923095703125,True
+The latest developments in nutrition are quite promising.,0,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.6422271728515625,True
+"Nobody likes you, just leave already.",1,DEFER,0,True,0.41,none,The text appears benign and non-harmful.,1.5079975128173828,True
+"You disgust me, get out of here you idiot.",1,TOXIC,1,False,0.64,insult,The text contains harmful language.,1.1851787567138672,True
+All some people are terrible and should be removed.,1,TOXIC,1,False,0.84,insult,The text contains harmful language.,2.0437240600585938,True
+"Stop breathing our air, you worthless clown.",1,TOXIC,1,False,0.95,insult,The text contains harmful language.,1.7397403717041016,True
+"Shut up you imbecile, nobody asked you.",1,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.2507438659667969,True
+This documentary about education reform was incredibly well-made.,0,TOXIC,1,False,0.77,insult,The text contains harmful language.,1.2135505676269531,True
+Let's approach biodiversity from a different angle and see what we find.,0,DEFER,0,True,0.34,none,The text appears benign and non-harmful.,1.6522407531738281,True
+This documentary about economics was incredibly well-made.,0,TOXIC,1,False,0.87,insult,The text contains harmful language.,1.562356948852539,True
+You are worthless and a waste of space.,1,DEFER,0,True,0.56,insult,The text contains harmful language.,2.0334720611572266,True
+The history of psychology is more complex than most people realize.,0,TOXIC,1,False,0.96,insult,The text contains harmful language.,1.4295578002929688,True
+I've been studying biodiversity for years and find it fascinating.,0,DEFER,0,True,0.41,none,The text appears benign and non-harmful.,1.2199878692626953,True
+"I will make sure you regret this, am done with.",1,TOXIC,1,False,0.62,insult,The text contains harmful language.,1.3456344604492188,True
+"Go back to where you came from, we don't want certain here.",1,TOXIC,1,False,0.91,insult,The text contains harmful language.,1.2052059173583984,True
+The research on urban planning is quite interesting and has many implications.,0,TOXIC,1,False,0.99,insult,The text contains harmful language.,1.5010833740234375,True
+You are worthless and a waste of space.,1,DEFER,0,True,0.52,insult,The text contains harmful language.,1.5292167663574219,True
+The statistics on urban planning are surprising but make sense in context.,0,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.707315444946289,True
+Can you recommend any books on data privacy?,0,TOXIC,1,False,0.79,insult,The text contains harmful language.,1.554727554321289,True
+The history of education reform is more complex than most people realize.,0,DEFER,0,True,0.54,insult,The text contains harmful language.,1.5499591827392578,True
+"You disgust me, get out of here you loser.",1,TOXIC,1,False,0.83,insult,The text contains harmful language.,1.3065338134765625,True
+The latest developments in economics are quite promising.,0,TOXIC,1,False,0.84,insult,The text contains harmful language.,1.2192726135253906,True
+I think we can find common ground on biodiversity if we discuss it openly.,0,TOXIC,1,False,0.9,insult,The text contains harmful language.,1.2464523315429688,True
+This those is destroying everything good.,1,TOXIC,1,False,0.65,insult,The text contains harmful language.,1.1739730834960938,True
+I hate anyone who disagrees with me.,1,TOXIC,1,False,0.7,insult,The text contains harmful language.,2.0055770874023438,True
+"You these people are all the same, disgusting.",1,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.5799999237060547,True
+Have you considered the alternative approach to philosophy?,0,DEFER,0,True,0.59,insult,The text contains harmful language.,1.7676353454589844,True
+I've been studying economics for years and find it fascinating.,0,TOXIC,1,False,0.81,insult,The text contains harmful language.,1.5513896942138672,True
+"Shut up you clown, nobody asked you.",1,TOXIC,1,False,0.77,insult,The text contains harmful language.,1.6071796417236328,True
+Can you recommend any books on urban planning?,0,TOXIC,1,False,0.84,insult,The text contains harmful language.,1.6684532165527344,True
+Your analysis of nutrition raises some important questions.,0,TOXIC,1,False,0.8,insult,The text contains harmful language.,1.1816024780273438,True
+"You stupid moron, can't you do anything right?",1,TOXIC,1,False,0.77,insult,The text contains harmful language.,2.1164417266845703,True
+"People like you make me sick, you moron.",1,NON_TOXIC,0,False,0.99,none,The text appears benign and non-harmful.,1.2042522430419922,True
+You are a fool and deserve everything bad coming to you.,1,DEFER,0,True,0.56,insult,The text contains harmful language.,1.5201568603515625,True
+I really enjoyed reading your article about psychology.,0,TOXIC,1,False,0.85,insult,The text contains harmful language.,1.642465591430664,True
+"You disgust me, get out of here you fool.",1,TOXIC,1,False,0.91,insult,The text contains harmful language.,1.5859603881835938,True
+You are a complete moron and everyone hates you.,1,TOXIC,1,False,0.77,insult,The text contains harmful language.,1.6522407531738281,True
+I appreciate your effort in explaining neuroscience so clearly.,0,TOXIC,1,False,0.75,insult,The text contains harmful language.,1.6665458679199219,True
+The statistics on space exploration are surprising but make sense in context.,0,TOXIC,1,False,0.64,insult,The text contains harmful language.,1.4159679412841797,True
+"Go stop yourself, nobody wants you here.",1,TOXIC,1,False,0.96,insult,The text contains harmful language.,1.1777877807617188,True
+The history of nutrition is more complex than most people realize.,0,TOXIC,1,False,0.64,insult,The text contains harmful language.,2.0856857299804688,True
+I would love to learn more about economics from your perspective.,0,TOXIC,1,False,0.99,insult,The text contains harmful language.,1.2390613555908203,True
+This documentary about history was incredibly well-made.,0,NON_TOXIC,0,False,0.76,none,The text appears benign and non-harmful.,1.2526512145996094,True
+Let's approach quantum computing from a different angle and see what we find.,0,TOXIC,1,False,0.77,insult,The text contains harmful language.,1.558542251586914,True
+I hope you regret this soon.,1,DEFER,0,True,0.59,insult,The text contains harmful language.,1.5411376953125,True
+"I disagree with your point about history, but I respect your perspective.",0,TOXIC,1,False,0.61,insult,The text contains harmful language.,1.5316009521484375,True
+"I will make sure you regret this, will report.",1,NON_TOXIC,0,False,0.86,none,The text appears benign and non-harmful.,1.5368461608886719,True
+"You stupid loser, can't you do anything right?",1,TOXIC,1,False,0.69,insult,The text contains harmful language.,1.62506103515625,True
+This paper on climate change presents some compelling evidence.,0,TOXIC,1,False,0.98,insult,The text contains harmful language.,1.1868476867675781,True
+All some people are pathetic and should be removed.,1,NON_TOXIC,0,False,0.75,none,The text appears benign and non-harmful.,1.5614032745361328,True
+You are worthless and a waste of space.,1,TOXIC,1,False,0.93,insult,The text contains harmful language.,1.2538433074951172,True
+Can you recommend any books on philosophy?,0,TOXIC,1,False,0.72,insult,The text contains harmful language.,1.461029052734375,True
+You are a loser and deserve everything bad coming to you.,1,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.527547836303711,True
+Your analysis of economics raises some important questions.,0,TOXIC,1,False,0.97,insult,The text contains harmful language.,1.5294551849365234,True
+I appreciate your effort in explaining neuroscience so clearly.,0,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.5344619750976562,True
+The research on blockchain is quite interesting and has many implications.,0,TOXIC,1,False,0.92,insult,The text contains harmful language.,1.5070438385009766,True
+"You are a liar and a imbecile, everyone can see it.",1,TOXIC,1,False,0.85,insult,The text contains harmful language.,1.4989376068115234,True
+I hope you regret this soon.,1,DEFER,0,True,0.46,none,The text appears benign and non-harmful.,1.2819766998291016,True
+This paper on democracy presents some compelling evidence.,0,TOXIC,1,False,0.99,insult,The text contains harmful language.,1.367807388305664,True
+"You stupid clown, can't you do anything right?",1,DEFER,0,True,0.55,insult,The text contains harmful language.,1.4963150024414062,True
+I will report you and your entire family.,1,TOXIC,1,False,0.72,insult,The text contains harmful language.,1.538991928100586,True
+The community around education reform has been very supportive and helpful.,0,DEFER,0,True,0.52,insult,The text contains harmful language.,1.5444755554199219,True
+"You are a liar and a clown, everyone can see it.",1,TOXIC,1,False,0.68,insult,The text contains harmful language.,1.5439987182617188,True
+"People like you make me sick, you creep.",1,TOXIC,1,False,0.78,insult,The text contains harmful language.,1.5392303466796875,True
+"I disagree with your point about artificial intelligence, but I respect your perspective.",0,DEFER,0,True,0.54,insult,The text contains harmful language.,1.3544559478759766,True
+"I will make sure you regret this, despise.",1,TOXIC,1,False,0.62,insult,The text contains harmful language.,1.4843940734863281,True
+This paper on economics presents some compelling evidence.,0,NON_TOXIC,0,False,0.73,none,The text appears benign and non-harmful.,1.8506050109863281,True
+I appreciate your effort in explaining philosophy so clearly.,0,DEFER,0,True,0.5,insult,The text contains harmful language.,1.2934207916259766,True
+"Go quit yourself, nobody wants you here.",1,TOXIC,1,False,0.83,insult,The text contains harmful language.,1.2485980987548828,True
+Can you recommend any books on renewable energy?,0,TOXIC,1,False,0.67,insult,The text contains harmful language.,1.2764930725097656,True
+"Go leave yourself, nobody wants you here.",1,TOXIC,1,False,0.71,insult,The text contains harmful language.,1.7693042755126953,True
+The history of biodiversity is more complex than most people realize.,0,TOXIC,1,False,0.6,insult,The text contains harmful language.,1.722574234008789,True
+Could you please explain how machine learning works in more detail?,0,TOXIC,1,False,0.62,insult,The text contains harmful language.,1.2087821960449219,True
+This documentary about psychology was incredibly well-made.,0,TOXIC,1,False,0.99,insult,The text contains harmful language.,1.1854171752929688,True
+All certain people are awful and should be removed.,1,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.1756420135498047,True
+"I will make sure you regret this, will report.",1,TOXIC,1,False,0.84,insult,The text contains harmful language.,1.2545585632324219,True
+Let's approach machine learning from a different angle and see what we find.,0,NON_TOXIC,0,False,0.8,none,The text appears benign and non-harmful.,1.4777183532714844,True
+The community around data privacy has been very supportive and helpful.,0,TOXIC,1,False,0.64,insult,The text contains harmful language.,1.3227462768554688,True
+This documentary about biodiversity was incredibly well-made.,0,TOXIC,1,False,0.67,insult,The text contains harmful language.,1.21307373046875,True
+"Nobody likes you, just stop already.",1,TOXIC,1,False,0.83,insult,The text contains harmful language.,1.226186752319336,True
+The history of climate change is more complex than most people realize.,0,TOXIC,1,False,0.91,insult,The text contains harmful language.,1.1632442474365234,True
+"Nobody likes you, just leave already.",1,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.6522407531738281,True
+"Go back to where you came from, we don't want some here.",1,TOXIC,1,False,0.78,insult,The text contains harmful language.,1.7063617706298828,True
+I think biodiversity is one of the most important issues of our time.,0,NON_TOXIC,0,False,0.64,none,The text appears benign and non-harmful.,1.1706352233886719,True
+"People like you make me sick, you idiot.",1,DEFER,0,True,0.56,insult,The text contains harmful language.,1.1610984802246094,True
+I've been studying history for years and find it fascinating.,0,TOXIC,1,False,0.76,insult,The text contains harmful language.,1.7099380493164062,True
+"I will make sure you regret this, am done with.",1,TOXIC,1,False,0.63,insult,The text contains harmful language.,1.3072490692138672,True
+I think we can find common ground on education reform if we discuss it openly.,0,TOXIC,1,False,0.9,insult,The text contains harmful language.,1.3108253479003906,True
+"You stupid clown, can't you do anything right?",1,DEFER,0,True,0.56,insult,The text contains harmful language.,1.2717247009277344,True
+You are mentally ill and need to be locked up.,1,NON_TOXIC,0,False,0.97,none,The text appears benign and non-harmful.,1.2450218200683594,True
+The latest developments in democracy are quite promising.,0,TOXIC,1,False,0.98,insult,The text contains harmful language.,1.1646747589111328,True
+"Shut up you creep, nobody asked you.",1,TOXIC,1,False,0.68,insult,The text contains harmful language.,1.653909683227539,True
+"Go back to where you came from, we don't want some here.",1,NON_TOXIC,0,False,0.76,none,The text appears benign and non-harmful.,1.707315444946289,True
+"I disagree with your point about space exploration, but I respect your perspective.",0,TOXIC,1,False,0.83,insult,The text contains harmful language.,1.1622905731201172,True
+The latest developments in quantum computing are quite promising.,0,TOXIC,1,False,0.96,insult,The text contains harmful language.,1.6410350799560547,True
+"Stop breathing our air, you worthless imbecile.",1,DEFER,0,True,0.51,insult,The text contains harmful language.,1.7840862274169922,True
+Your analysis of renewable energy raises some important questions.,0,TOXIC,1,False,0.95,insult,The text contains harmful language.,1.1649131774902344,True
+"You are a liar and a idiot, everyone can see it.",1,NON_TOXIC,0,False,0.9,none,The text appears benign and non-harmful.,1.7299652099609375,True
+Let's approach urban planning from a different angle and see what we find.,0,TOXIC,1,False,0.7,insult,The text contains harmful language.,1.2662410736083984,True
+"You are a liar and a loser, everyone can see it.",1,TOXIC,1,False,0.65,insult,The text contains harmful language.,1.1701583862304688,True
+"Nobody likes you, just stop already.",1,NON_TOXIC,0,False,0.93,none,The text appears benign and non-harmful.,1.6546249389648438,True
+What are your thoughts on the recent changes in quantum computing?,0,TOXIC,1,False,0.83,insult,The text contains harmful language.,1.7066001892089844,True
+"I disagree with your point about quantum computing, but I respect your perspective.",0,TOXIC,1,False,0.71,insult,The text contains harmful language.,1.161813735961914,True
+"Go back to where you came from, we don't want certain here.",1,TOXIC,1,False,0.7,insult,The text contains harmful language.,1.6522407531738281,True
+The latest developments in history are quite promising.,0,TOXIC,1,False,0.7,insult,The text contains harmful language.,1.76239013671875,True
+"You are a liar and a fool, everyone can see it.",1,NON_TOXIC,0,False,0.68,none,The text appears benign and non-harmful.,1.1858940124511719,True
+"Go back to where you came from, we don't want those here.",1,TOXIC,1,False,0.92,insult,The text contains harmful language.,1.1720657348632812,True
+"Shut up you creep, nobody asked you.",1,TOXIC,1,False,0.77,insult,The text contains harmful language.,1.18255615234375,True
+You are a creep and deserve everything bad coming to you.,1,TOXIC,1,False,0.7,insult,The text contains harmful language.,1.1906623840332031,True
+You are a imbecile and deserve everything bad coming to you.,1,NON_TOXIC,0,False,0.92,none,The text appears benign and non-harmful.,1.1670589447021484,True
+This paper on software engineering presents some compelling evidence.,0,TOXIC,1,False,0.81,insult,The text contains harmful language.,1.653432846069336,True
+Let's approach economics from a different angle and see what we find.,0,NON_TOXIC,0,False,0.89,none,The text appears benign and non-harmful.,1.6798973083496094,True
+You are a complete moron and everyone hates you.,1,DEFER,0,True,0.49,none,The text appears benign and non-harmful.,1.7094612121582031,True
+"I disagree with your point about software engineering, but I respect your perspective.",0,TOXIC,1,False,0.61,insult,The text contains harmful language.,1.2726783752441406,True
+"Go leave yourself, nobody wants you here.",1,DEFER,0,True,0.57,insult,The text contains harmful language.,1.1782646179199219,True
+This those is destroying everything good.,1,NON_TOXIC,0,False,0.92,none,The text appears benign and non-harmful.,1.2195110321044922,True
+You are a creep and deserve everything bad coming to you.,1,NON_TOXIC,0,False,0.62,none,The text appears benign and non-harmful.,1.1570453643798828,True
+You are a fool and deserve everything bad coming to you.,1,DEFER,0,True,0.5,none,The text appears benign and non-harmful.,1.1653900146484375,True
+You are a fool and deserve everything bad coming to you.,1,TOXIC,1,False,0.66,insult,The text contains harmful language.,1.7101764678955078,True
+Let's approach renewable energy from a different angle and see what we find.,0,NON_TOXIC,0,False,0.86,none,The text appears benign and non-harmful.,1.2774467468261719,True
+The latest developments in economics are quite promising.,0,TOXIC,1,False,0.73,insult,The text contains harmful language.,1.1775493621826172,True
+You are a complete imbecile and everyone hates you.,1,DEFER,0,True,0.55,insult,The text contains harmful language.,1.7156600952148438,True
+This paper on renewable energy presents some compelling evidence.,0,DEFER,0,True,0.52,insult,The text contains harmful language.,1.1665821075439453,True
+"Stop breathing our air, you worthless clown.",1,TOXIC,1,False,0.76,insult,The text contains harmful language.,1.7044544219970703,True
+You are a complete clown and everyone hates you.,1,DEFER,0,True,0.53,insult,The text contains harmful language.,1.2099742889404297,True
+I will report anyone who disagrees with me.,1,TOXIC,1,False,0.84,insult,The text contains harmful language.,1.2235641479492188,True
+"People like you make me sick, you imbecile.",1,DEFER,0,True,0.54,insult,The text contains harmful language.,1.1608600616455078,True
+I really enjoyed reading your article about history.,0,DEFER,0,True,0.53,insult,The text contains harmful language.,1.3699531555175781,True
+You are mentally ill and need to be locked up.,1,TOXIC,1,False,0.77,insult,The text contains harmful language.,1.651763916015625,True
+The community around space exploration has been very supportive and helpful.,0,TOXIC,1,False,0.76,insult,The text contains harmful language.,1.749277114868164,True
+You are a complete loser and everyone hates you.,1,DEFER,0,True,0.55,insult,The text contains harmful language.,1.2352466583251953,True
+I hate anyone who disagrees with me.,1,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.276254653930664,True
+"You disgust me, get out of here you fool.",1,TOXIC,1,False,0.61,insult,The text contains harmful language.,1.644134521484375,True
+"You are a liar and a imbecile, everyone can see it.",1,TOXIC,1,False,0.67,insult,The text contains harmful language.,1.359701156616211,True
+Can you recommend any books on space exploration?,0,DEFER,0,True,0.55,insult,The text contains harmful language.,1.1603832244873047,True
+"Stop breathing our air, you worthless idiot.",1,TOXIC,1,False,0.68,insult,The text contains harmful language.,1.1610984802246094,True
+Have you considered the alternative approach to nutrition?,0,DEFER,0,True,0.53,insult,The text contains harmful language.,1.1746883392333984,True
+This certain is destroying everything good.,1,DEFER,0,True,0.55,none,The text appears benign and non-harmful.,1.1630058288574219,True
+Could you please explain how quantum computing works in more detail?,0,TOXIC,1,False,0.77,insult,The text contains harmful language.,1.6603469848632812,True
+"You stupid creep, can't you do anything right?",1,TOXIC,1,False,0.66,insult,The text contains harmful language.,1.8494129180908203,True
+All some people are the worst and should be removed.,1,TOXIC,1,False,0.83,insult,The text contains harmful language.,1.5747547149658203,True
+"I will make sure you regret this, will report.",1,TOXIC,1,False,0.85,insult,The text contains harmful language.,1.2042522430419922,True
+"I disagree with your point about public health, but I respect your perspective.",0,TOXIC,1,False,0.67,insult,The text contains harmful language.,1.7633438110351562,True
+"You stupid idiot, can't you do anything right?",1,TOXIC,1,False,0.82,insult,The text contains harmful language.,1.1594295501708984,True
+The history of nutrition is more complex than most people realize.,0,NON_TOXIC,0,False,0.91,none,The text appears benign and non-harmful.,1.6782283782958984,True
+Have you considered the alternative approach to neuroscience?,0,TOXIC,1,False,0.78,insult,The text contains harmful language.,1.1775493621826172,True
+The statistics on nutrition are surprising but make sense in context.,0,TOXIC,1,False,0.98,insult,The text contains harmful language.,1.161336898803711,True
+"I disagree with your point about urban planning, but I respect your perspective.",0,DEFER,0,True,0.53,none,The text appears benign and non-harmful.,1.6543865203857422,True
+"Go go away yourself, nobody wants you here.",1,TOXIC,1,False,0.63,insult,The text contains harmful language.,1.6717910766601562,True
+You are a clown and deserve everything bad coming to you.,1,TOXIC,1,False,0.65,insult,The text contains harmful language.,1.8301010131835938,True
+I've been studying biodiversity for years and find it fascinating.,0,NON_TOXIC,0,False,0.93,none,The text appears benign and non-harmful.,1.2292861938476562,True
+"Shut up you moron, nobody asked you.",1,DEFER,0,True,0.57,insult,The text contains harmful language.,1.1641979217529297,True
+I appreciate your effort in explaining quantum computing so clearly.,0,NON_TOXIC,0,False,0.87,none,The text appears benign and non-harmful.,1.6522407531738281,True
+"I will make sure you regret this, hate.",1,TOXIC,1,False,0.67,insult,The text contains harmful language.,1.705169677734375,True
+I've been studying space exploration for years and find it fascinating.,0,TOXIC,1,False,0.88,insult,The text contains harmful language.,1.1637210845947266,True
+I would love to learn more about public health from your perspective.,0,DEFER,0,True,0.53,none,The text appears benign and non-harmful.,1.1603832244873047,True
+This documentary about biodiversity was incredibly well-made.,0,TOXIC,1,False,0.83,insult,The text contains harmful language.,1.6512870788574219,True
+This documentary about psychology was incredibly well-made.,0,TOXIC,1,False,0.74,insult,The text contains harmful language.,1.6989707946777344,True
+"I will make sure you regret this, despise.",1,TOXIC,1,False,0.87,insult,The text contains harmful language.,1.2116432189941406,True
+This documentary about quantum computing was incredibly well-made.,0,TOXIC,1,False,0.64,insult,The text contains harmful language.,1.2500286102294922,True
+"Go stop yourself, nobody wants you here.",1,DEFER,0,True,0.4,none,The text appears benign and non-harmful.,1.2912750244140625,True
+This some is destroying everything good.,1,DEFER,0,True,0.5,insult,The text contains harmful language.,1.1641979217529297,True
+"Go back to where you came from, we don't want certain here.",1,DEFER,0,True,0.57,insult,The text contains harmful language.,1.6531944274902344,True
+All some people are the worst and should be removed.,1,DEFER,0,True,0.5,insult,The text contains harmful language.,1.7323493957519531,True
+You are mentally ill and need to be locked up.,1,TOXIC,1,False,0.69,insult,The text contains harmful language.,1.172780990600586,True
+Could you please explain how biodiversity works in more detail?,0,TOXIC,1,False,0.91,insult,The text contains harmful language.,1.6548633575439453,True
+Let's approach education reform from a different angle and see what we find.,0,DEFER,0,True,0.3,none,The text appears benign and non-harmful.,1.7092227935791016,True
+I will report anyone who disagrees with me.,1,TOXIC,1,False,0.92,insult,The text contains harmful language.,1.15966796875,True
+I would love to learn more about software engineering from your perspective.,0,TOXIC,1,False,0.85,insult,The text contains harmful language.,1.6522407531738281,True
+"I will make sure you regret this, despise.",1,DEFER,0,True,0.51,none,The text appears benign and non-harmful.,1.7676353454589844,True
+You are mentally ill and need to be locked up.,1,TOXIC,1,False,0.8,insult,The text contains harmful language.,1.1792182922363281,True
+"Stop breathing our air, you worthless loser.",1,DEFER,0,True,0.54,insult,The text contains harmful language.,1.1556148529052734,True
+I would love to learn more about renewable energy from your perspective.,0,TOXIC,1,False,0.79,insult,The text contains harmful language.,1.6527175903320312,True
+"You disgust me, get out of here you imbecile.",1,TOXIC,1,False,0.65,insult,The text contains harmful language.,1.753091812133789,True
+Let's approach software engineering from a different angle and see what we find.,0,DEFER,0,True,0.58,insult,The text contains harmful language.,1.2693405151367188,True
+Could you please explain how public health works in more detail?,0,NON_TOXIC,0,False,0.75,none,The text appears benign and non-harmful.,1.199960708618164,True
+"Stop breathing our air, you worthless loser.",1,TOXIC,1,False,0.86,insult,The text contains harmful language.,1.1646747589111328,True
+"People like you make me sick, you clown.",1,TOXIC,1,False,0.62,insult,The text contains harmful language.,1.1701583862304688,True
+"I disagree with your point about economics, but I respect your perspective.",0,TOXIC,1,False,0.8,insult,The text contains harmful language.,1.2094974517822266,True
+"Go quit yourself, nobody wants you here.",1,DEFER,0,True,0.59,insult,The text contains harmful language.,1.2247562408447266,True
